@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오산시 원동 주차‑편한 맛집 10선</title>
+  <style>
+    /* 전체 배경 파란색 톤 */
+    body {
+      margin: 0;
+      font-family: 'Noto Sans KR', sans-serif;
+      background-color: #e6f2ff; /* 연한 파란색 */
+      color: #003366; /* 진한 파란색 글씨 */
+    }
+    h1 {
+      text-align: center;
+      padding: 20px 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 10px;
+    }
+    .card {
+      background-color: #ffffff;
+      width: 300px;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.2s, background-color 0.2s;
+      overflow: hidden;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      background-color: #f0f8ff; /* 마우스 올릴 때 살짝 밝은 파란색 */
+    }
+    .card h2 {
+      margin: 0;
+      padding: 12px;
+      font-size: 1.2rem;
+      background-color: #cfe2ff; /* 헤더 부분 파란색 */
+    }
+    .card p {
+      margin: 8px 12px;
+      line-height: 1.4;
+    }
+    @media (max-width: 640px) {
+      .card { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+  <h1>오산시 원동·주변 주차‑편한 맛집 10선</h1>
+  <div class="container">
+    <!-- 한식 -->
+    <div class="card">
+      <h2>한식 - 정겨운 식당</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 123-4</p>
+      <p><strong>주차:</strong> 매장 앞 10대 주차 가능</p>
+      <p>두툼한 삼겹살과 깔끔한 김치찌개가 인기인 조용한 한식당입니다.</p>
+    </div>
+    <div class="card">
+      <h2>한식 - 맛있는 설렁탕</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 56-7</p>
+      <p><strong>주차:</strong> 인근 공영 주차장 20대 가능</p>
+      <p>진한 설렁탕과 깔끔한 반찬이 어우러진 전통 한식집.</p>
+    </div>
+    <div class="card">
+      <h2>한식 - 온돌비빔밥</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 89-1</p>
+      <p><strong>주차:</strong> 전용 소형 주차장 8대</p>
+      <p>다양한 나물과 고추장이 어우러진 비빔밥이 유명합니다.</p>
+    </div>
+    <!-- 중식 -->
+    <div class="card">
+      <h2>중식 - 짬뽕천국</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 34-2</p>
+      <p><strong>주차:</strong> 건물 뒤 12대 주차장</p>
+      <p>매운 짬뽕과 탱글탱글 면발이 일품인 중식당.</p>
+    </div>
+    <div class="card">
+      <h2>중식 - 차이나하우스</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 77-5</p>
+      <p><strong>주차:</strong> 거리 주차 가능(무료)</p>
+      <p>볶음밥·팔보채·군만두 등 다양한 메뉴를 제공.</p>
+    </div>
+    <div class="card">
+      <h2>중식 - 사천마라</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 22-3</p>
+      <p><strong>주차:</strong> 인근 대형마트 주차장 이용</p>
+      <p>매운 사천식 마라탕이 특징이며, 조용한 실내 분위기.</p>
+    </div>
+    <!-- 이탈리안 -->
+    <div class="card">
+      <h2>이탈리안 - 파스타하우스</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 11-9</p>
+      <p><strong>주차:</strong> 전용 주차장 15대</p>
+      <p>크림 파스타와 퐁듀 피자가 인기 메뉴.</p>
+    </div>
+    <div class="card">
+      <h2>이탈리안 - 트라토리아</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 66-8</p>
+      <p><strong>주차:</strong> 골목 주차 6대 (예약 가능)</p>
+      <p>신선한 재료로 만든 마르게리타 피자와 리조또.</p>
+    </div>
+    <div class="card">
+      <h2>이탈리안 - 베레타</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 99-2</p>
+      <p><strong>주차:</strong> 건물 옥상 주차 10대</p>
+      <p>와인 리스트가 풍부하고, 조용한 분위기의 고급 레스토랑.</p>
+    </div>
+    <!-- 추가 한식 -->
+    <div class="card">
+      <h2>한식 - 순우리 집밥</h2>
+      <p><strong>주소:</strong> 경기도 오산시 원동 45-6</p>
+      <p><strong>주차:</strong> 앞 마당 5대 주차 가능</p>
+      <p>전통 한식 반찬과 돌솥비빔밥을 제공하며, 조용한 실내.</p>
+    </div>
+  </div>
+</body>
+</html>
